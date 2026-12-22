@@ -6,14 +6,14 @@
 <title> PS4Jb</title>
 <style>
     :root {
-        --bg-overlay: transparent; /* إزالة التعتيم لتبقى الصورة بألوانها الحقيقية */
-        --panel-bg: rgba(15, 18, 24, 0.65); /* تقليل التعتيم لزيادة حيوية الخلفية */
-        --border-glass: rgba(255, 255, 255, 0.18);
-        --accent: #b493ff;
-        --accent-glow: rgba(180, 147, 255, 0.5);
+        --bg-overlay: rgba(13, 14, 16, 0.08);
+        --panel-bg: rgba(25, 28, 32, 0.75);
+        --border-glass: rgba(255, 255, 255, 0.12);
+        --accent: #a78bfa;
+        --accent-glow: rgba(167, 139, 250, 0.4);
         --text-main: #ffffff;
-        --text-sub: #e2e8f0;
-        --ok: #4ade80; /* لون أخضر زاهٍ وواضح */
+        --text-sub: #cbd5e1;
+        --ok: #7fd0a0;
         --bad: #f87171;
         --mono: Consolas, "DejaVu Sans Mono", monospace;
     }
@@ -26,12 +26,14 @@
     }
 
     body {
-        background-image: url("../img.jpg");
-        background-size: cover; /* جعل الصورة تغطي كامل الشاشة بشكل طبيعي وحيوي */
+        background-image: 
+            linear-gradient(var(--bg-overlay), var(--bg-overlay)),
+            url("../img.jpg");
+        /* عرض الخلفية كاملة على شاشة 16:9 بدون قص الأطراف */
+        background-size: 100% 100%;
         background-position: center center;
         background-attachment: fixed;
         background-repeat: no-repeat;
-        filter: saturate(1.25) brightness(1.12) contrast(1.05); /* فلتر مخصص لزيادة تشبع الألوان، السطوع، والتباين */
         color: var(--text-main);
         min-height: 100vh;
         width: 100%;
@@ -41,17 +43,12 @@
         overflow-x: hidden;
     }
 
-    /* لمنع الفلتر من التأثير على النصوص وصندوق المحتوى */
     body::before {
         content: "";
         position: fixed;
         top: 0; left: 0; right: 0; bottom: 0;
-        background-image: url("../img.jpg");
-        background-size: cover;
-        background-position: center center;
-        background-attachment: fixed;
-        background-repeat: no-repeat;
-        filter: saturate(1.3) brightness(1.15) contrast(1.05); /* جعل الخلفية زاهية ومشرقة جداً */
+        background: inherit;
+        filter: saturate(1.3) contrast(1.08) brightness(1.05);
         z-index: -1;
     }
 
@@ -73,8 +70,8 @@
         border: 1px solid var(--border-glass);
         padding: 15px 25px;
         border-radius: 14px;
-        backdrop-filter: blur(10px);
-        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 8px 32px rgba(0, 0, 0, 0.5);
     }
 
     .brand-name {
@@ -90,8 +87,8 @@
         border: 1px solid var(--border-glass);
         border-radius: 16px;
         padding: 30px;
-        backdrop-filter: blur(10px);
-        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+        backdrop-filter: blur(12px);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
         display: flex;
         flex-direction: column;
         gap: 20px;
@@ -119,23 +116,22 @@
     }
 
     .status-panel {
-        background: rgba(10, 12, 15, 0.75);
+        background: rgba(10, 12, 15, 0.85);
         border: 1px solid rgba(255, 255, 255, 0.1);
         border-radius: 12px;
         padding: 25px;
         display: flex;
         flex-direction: column;
         gap: 15px;
-        box-shadow: inset 0 2px 8px rgba(0,0,0,0.4);
+        box-shadow: inset 0 2px 8px rgba(0,0,0,0.6);
         align-items: center;
         text-align: center;
     }
 
     .status-text {
         font-size: 1.1rem;
-        font-weight: 600;
+        font-weight: 500;
         color: var(--ok);
-        text-shadow: 0 0 8px rgba(74, 222, 128, 0.4);
     }
 
     .foot {
@@ -149,26 +145,14 @@
 </head>
 <body>
 
-<div class="shell">
-    <header class="topbar">
-        <div class="brand-name">PS4 Jailbreak</div>
-    </header>
 
-    <main class="wrap">
-        <section class="hero">
-            <h1 class="hero-title">PS4 Exploit <span class="accent">Host</span></h1>
-            <p class="hero-sub">GoldHEN Payload Loader</p>
-        </section>
 
-        <section class="status-panel">
-            <div id="msgs" class="status-text">Loading goldhen_2.4b19... Please Wait</div>
-        </section>
-    </main>
+   
 
-    <footer class="foot">
-        <p></p>
-    </footer>
+            <div id="msgs" class="status-text">Loading goldhen_2.4b19... Please Wait</div
+
 </div>
+
 
 <script>
 var uaFull = navigator.userAgent;
@@ -193,7 +177,7 @@ if (!isPS4) {
             window.location.replace("cache700.html");
         } else if (fwNum >= 9.00 && fwNum <= 14.02) {
             window.location.replace("cachewobkot.html");
-        } else if (fwNum == 14.04) {
+        } else if (fwNum = 14.04 || fwNum == 14.04) {
             window.location.replace("cacheslopkit.html");
         } else {
             document.addEventListener("DOMContentLoaded", () => {
@@ -220,7 +204,7 @@ if (!isPS4) {
             script.onerror = onScriptError;
             document.head.appendChild(script);
         }
-        else if (fwNum == 14.04) {
+        else if (fwNum = 14.04 || fwNum == 14.04) {
             var script = document.createElement('script');
             script.type = 'module';
             script.src = "slopkit/chain_afunix.js?v=19";
@@ -231,5 +215,7 @@ if (!isPS4) {
 }
 </script>
 
+
 </body>
 </html>
+```[cite: 1]
