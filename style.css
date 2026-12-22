@@ -1,0 +1,111 @@
+/* Theme: Custom Minimalist Grid */
+html {
+    background-color: #111215;
+    background-image:
+        radial-gradient(circle at 18% 12%, rgba(168, 85, 247, 0.14), transparent 36%),
+        radial-gradient(circle at 85% 24%, rgba(20, 184, 166, 0.12), transparent 38%),
+        linear-gradient(to bottom, rgba(17, 18, 21, 0.88), rgba(17, 18, 21, 0.96)),
+        url('img.jpg');
+    background-position: center, center, center, center;
+    background-size: auto, auto, cover, cover;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    color: #e5e7eb;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    text-align: center;
+    min-height: 100%;
+    overflow-x: hidden;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: #f3f4f6;
+    text-shadow: none;
+    margin: 26px auto 18px;
+    padding: 0 12px 10px;
+    display: inline-block;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+#progress {
+    display: block;
+}
+
+#menu {
+    display: block;
+}
+
+#crypto {
+    display: none;
+}
+
+#tools {
+    display: none;
+}
+
+#lnx {
+    display: none;
+}
+
+#mods {
+    display: none;
+}
+
+.btn {
+    position: relative;
+    background-color: #181a20;
+    color: #e5e7eb;
+    width: 227px;
+    height: 46px;
+    padding-bottom: 2px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    margin: 8px 6px;
+    border: 1px solid #2e3340;
+    border-left: 3px solid #8b5cf6;
+    border-radius: 2px;
+    box-shadow: none;
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #222631;
+    border-color: #4b5563;
+    border-left-color: #c084fc;
+    color: #ffffff;
+}
+
+.btn-onln {
+    border-left-color: #14b8a6;
+}
+
+.btn-onln:hover {
+    border-left-color: #5eead4;
+}
+
+.btn-toolbox {
+    border-left-color: #f97316;
+}
+
+.btn-toolbox:hover {
+    border-left-color: #fdba74;
+}
+
+.btn-multi {
+    border-left-color: #eab308;
+}
+
+.btn-multi:hover {
+    border-left-color: #fde047;
+}

@@ -1,0 +1,22 @@
+CACHE MANIFEST
+
+CACHE:
+../img.jpg
+../style.css
+index.html
+slopkit\host.js
+slopkit\chain_afunix.js?v=19
+slopkit\core.js?v=10
+slopkit\mem.js
+slopkit\int64.js
+slopkit\ps4_offsets.js
+slopkit\rpc_worker.js
+slopkit\payload.bin
+slopkit\fw14_patch_kexec_1404.js
+slopkit\patches\1404patch.bin
+slopkit\patches\hen_1404_v2.bin
+slopkit\patches\goldhen_1404.bin
+slopkit\stages\01_fire_bh.js
+slopkit\stages\02_hen_def.js
+NETWORK:
+*
